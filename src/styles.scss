@@ -1,0 +1,85 @@
+/* =============================================
+   CSS Reset / Normalize — Modern (2024)
+   ============================================= */
+
+/* 1. Box-sizing en todos los elementos */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Márgenes y paddings por defecto */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Mejoras tipográficas del documento */
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+  hanging-punctuation: first last;
+}
+
+/* 4. Altura mínima de pantalla completa y stacking context propio */
+body {
+  min-height: 100dvh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 5. Imágenes y medios responsivos por defecto */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 6. Herencia de fuente en inputs y botones */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* 7. Evita overflow de texto largo */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 8. Lista sin estilos cuando tiene role="list" */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* 9. Animaciones — respeta preferencias de accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 10. Raíz de stacking context para el router de Angular */
+#root,
+app-root {
+  isolation: isolate;
+}

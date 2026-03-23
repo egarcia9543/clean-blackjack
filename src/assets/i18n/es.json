@@ -1,0 +1,8 @@
+{
+  "create": {
+    "title": "Iniciar un nuevo juego",
+    "label": "Ingresa tu nombre*",
+    "error": "Por favor ingresa tu nombre",
+    "button": "Crear Juego"
+  }
+}

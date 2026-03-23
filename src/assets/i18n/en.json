@@ -1,0 +1,8 @@
+{
+  "create": {
+    "title": "Launch a new game",
+    "label": "Enter your name*",
+    "error": "Please enter your name",
+    "button": "Create Game"
+  }
+}

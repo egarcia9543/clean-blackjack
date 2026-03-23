@@ -1,0 +1,20 @@
+@let nameControl = createSessionForm.get('name');
+<section class="create-session">
+  <div class="create-session__backdrop"></div>
+  <form class="create-session__form" [formGroup]="createSessionForm">
+    <h1 class="create-session__title">{{ 'create.title' | translate }}</h1>
+    <labx-input
+      [label]="'create.label' | translate"
+      formControlName="name"
+      ngDefaultControl
+      [error]="nameControl?.touched && nameControl?.errors?.['required'] ? ('create.error' | translate) : null">
+    </labx-input>
+
+    <labx-button
+      class="create-session__cta"
+      [label]="'create.button' | translate"
+      [disabled]="!createSessionForm.valid"
+      (labxClick)="createSession()">
+    </labx-button>
+  </form>
+</section>
